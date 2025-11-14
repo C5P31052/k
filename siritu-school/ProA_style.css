@@ -1,0 +1,45 @@
+
+main {
+	background: #efffff;
+	
+}
+
+.card-img-top{padding: 10px;
+              margin-top: 20px;}
+
+.container{padding: 10px;}
+
+
+.bg-head {
+	background: #deedff url(/photos/header_back_ground.jpg) repeat-x;
+}
+
+
+
+
+
+.bg-lightblue{
+	background: #99e0ff;
+}
+
+.border-dashed{
+	border: 1pt;
+	border-style: dashed;
+}
+
+.border-radius{
+	border: 1pt;
+  border-radius: 10px;
+}
+
+.box-shadow{
+	box-shadow: 2px 2px 4px gray; 
+}
+
+
+iframe{padding: 10px;
+	
+	width: 540px;
+	height: 350px;
+}
+
